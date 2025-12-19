@@ -136,7 +136,7 @@ export default function ProjectsSection() {
                 <HolographicCard className="group h-full">
                   {/* Image Placeholder area */}
                   <div className="relative h-56 w-full overflow-hidden border-b border-white/5 bg-zinc-800">
-                    <div className="absolute inset-0 bg-gradient-to-br from-[#4ade80]/5 via-purple-500/5 to-transparent opacity-50 transition-opacity group-hover:opacity-100" />
+                    <div className="absolute inset-0 bg-gradient-to-br from-[#4ade80]/10 via-purple-500/10 to-transparent opacity-100" />
 
                     {/* Mock UI Elements */}
                     <div className="absolute left-6 top-6 right-6 bottom-0 rounded-t-xl bg-black/40 border border-white/10 backdrop-blur-sm p-4 transition-transform duration-500 group-hover:translate-y-[-10px] group-hover:scale-[1.02]">

@@ -128,16 +128,7 @@ export default function AboutSection() {
                 </p>
               </li>
 
-              <li className="relative ml-8">
-                <div className="absolute -left-[39px] h-5 w-5 rounded-full border-2 border-zinc-700 bg-zinc-900" />
-                <div className="mb-2 text-xs font-bold uppercase tracking-wider text-zinc-500">
-                  Achievements
-                </div>
-                <h3 className="text-lg font-bold text-white">Hacknovate&apos;25 Runner-up</h3>
-                <p className="mt-3 text-sm leading-relaxed text-zinc-400">
-                  Secured 2nd place in a 24-hour hackathon by developing a KEC Student Portal (UI/UX).
-                </p>
-              </li>
+
             </ol>
           </div>
 

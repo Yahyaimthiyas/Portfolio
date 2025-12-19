@@ -111,11 +111,10 @@ export default function AchievementsSection() {
               <div className="mb-8">
                 <div className="mb-3 text-xs font-bold uppercase text-zinc-500">Tech Stack</div>
                 <div className="flex flex-wrap gap-2">
-                  {['React', 'Tailwind', 'Figma'].map((tech) => (
+                  {['Figma', 'UI/UX'].map((tech) => (
                     <div key={tech} className="flex items-center gap-2 rounded-full border border-white/10 bg-white/5 px-4 py-2 text-sm font-medium text-white">
-                      {tech === 'React' && <Code className="h-4 w-4 text-blue-400" />}
-                      {tech === 'Tailwind' && <div className="h-4 w-4 rounded-full bg-cyan-400" />}
                       {tech === 'Figma' && <PenTool className="h-4 w-4 text-pink-400" />}
+                      {tech === 'UI/UX' && <div className="h-4 w-4 rounded-full bg-purple-400" />}
                       {tech}
                     </div>
                   ))}
